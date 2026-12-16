@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-16 12:59:36,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-16 17:59:13,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -38,8 +38,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
-河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
